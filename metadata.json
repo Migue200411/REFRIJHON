@@ -1,0 +1,6 @@
+{
+  "name": "REFRIJHON – Aire Acondicionado y Minisplit",
+  "description": "Sitio web comercial e inteligente para REFRIJHON: instalación, mantenimiento, limpieza y diagnóstico de aires acondicionados minisplit con solicitud directa por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#EDF7FA" stroke="#0DA4BF" stroke-width="2.5"/>
+  <path d="M12 18C18 8 34 6 44 13C34 14 25 18 19 25C15 24 12 21 12 18Z" fill="#0DA4BF"/>
+  <path d="M46 12C56 18 58 34 51 44C50 34 46 25 39 19C40 15 43 12 46 12Z" fill="#82D4E5"/>
+  <path d="M52 46C46 56 30 58 20 51C30 50 39 46 45 39C49 40 52 43 52 46Z" fill="#0DA4BF"/>
+  <path d="M18 52C8 46 6 30 13 20C14 30 18 39 25 45C24 49 21 52 18 52Z" fill="#82D4E5"/>
+  <circle cx="32" cy="32" r="14" fill="#FFFFFF"/>
+  <text x="32" y="39" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="21" fill="#C51B20">R</text>
+</svg>

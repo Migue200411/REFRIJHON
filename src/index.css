@@ -1,0 +1,155 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-sans: "Manrope", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-petrol: #071A29;
+  --color-turquoise: #00B6CE;
+  --color-glacier: #C5F4FA;
+  --color-ice: #F4F8FA;
+  --color-crimson: #C51B20;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #F4F8FA;
+    color: #071A29;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* REFRIJHON Cooling Experience Atmospheric Surfaces (Zero purple tones) */
+.experience-mesh-petrol {
+  background-color: #071A29;
+  background-image:
+    radial-gradient(at 18% 22%, rgba(0, 182, 206, 0.28) 0px, transparent 50%),
+    radial-gradient(at 82% 28%, rgba(197, 244, 250, 0.14) 0px, transparent 48%),
+    radial-gradient(at 52% 92%, rgba(0, 182, 206, 0.22) 0px, transparent 56%),
+    linear-gradient(155deg, #071A29 0%, #0A253A 52%, #062134 100%);
+}
+
+.experience-mesh-ice {
+  background-color: #F4F8FA;
+  background-image:
+    radial-gradient(at 10% 10%, rgba(197, 244, 250, 0.55) 0px, transparent 48%),
+    radial-gradient(at 90% 85%, rgba(0, 182, 206, 0.12) 0px, transparent 52%),
+    linear-gradient(180deg, #F4F8FA 0%, #FAFDFF 55%, #EBF6F9 100%);
+}
+
+.experience-mesh-glacier {
+  background-color: #E8F7FA;
+  background-image:
+    radial-gradient(at 22% 18%, rgba(0, 182, 206, 0.18) 0px, transparent 50%),
+    radial-gradient(at 85% 75%, rgba(197, 244, 250, 0.85) 0px, transparent 55%),
+    linear-gradient(145deg, #F4F8FA 0%, #D9F5FA 100%);
+}
+
+.experience-mesh-teal {
+  background-color: #0092A8;
+  background-image:
+    radial-gradient(at 15% 20%, rgba(197, 244, 250, 0.35) 0px, transparent 48%),
+    radial-gradient(at 85% 80%, rgba(7, 26, 41, 0.58) 0px, transparent 55%),
+    linear-gradient(135deg, #00B6CE 0%, #008CA1 48%, #071A29 100%);
+}
+
+.cooling-dots-texture {
+  background-image: radial-gradient(rgba(197, 244, 250, 0.14) 1px, transparent 1px);
+  background-size: 26px 26px;
+}
+
+.cooling-dots-texture-dark {
+  background-image: radial-gradient(rgba(7, 26, 41, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Seamless edge blend for studio minisplit render */
+.studio-product-mask {
+  -webkit-mask-image: radial-gradient(ellipse 90% 86% at 50% 50%, #000 66%, transparent 100%);
+  mask-image: radial-gradient(ellipse 90% 86% at 50% 50%, #000 66%, transparent 100%);
+}
+
+/* Gentle cooling animations */
+@keyframes float-product {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+@keyframes air-stream-flow {
+  0% {
+    stroke-dashoffset: 180;
+    opacity: 0.15;
+  }
+  45% {
+    opacity: 0.8;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.12;
+  }
+}
+
+@keyframes mist-drift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(14px, 12px, 0) scale(1.15);
+    opacity: 0.7;
+  }
+}
+
+.animate-float-product {
+  animation: float-product 6.5s ease-in-out infinite;
+}
+
+.animate-air-stream {
+  stroke-dasharray: 90 90;
+  animation: air-stream-flow 5.5s linear infinite;
+}
+
+.animate-air-stream-slow {
+  stroke-dasharray: 110 70;
+  animation: air-stream-flow 7.5s linear infinite;
+}
+
+.animate-mist-drift {
+  animation: mist-drift 8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-product,
+  .animate-air-stream,
+  .animate-air-stream-slow,
+  .animate-mist-drift {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
