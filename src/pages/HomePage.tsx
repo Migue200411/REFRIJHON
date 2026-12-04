@@ -93,31 +93,31 @@ export function HomePage() {
             </p>
           </motion.div>
 
-          {/* Centerpiece: Floating Studio Minisplit + Cold Air Current Ribbons */}
+          {/* Centerpiece: Floating Studio Minisplit seamlessly integrated + Cold Air Current Ribbons */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.97 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-            className="relative max-w-3xl mx-auto my-2 sm:my-4"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+            className="relative max-w-3xl mx-auto my-2 sm:my-3"
           >
-            {/* Studio Minisplit Unit */}
-            <div className="relative z-10 animate-float-product">
-              <div className="aspect-[16/8.2] w-full overflow-hidden studio-product-mask flex items-center justify-center">
+            {/* Studio Minisplit Unit blended seamlessly into the ambient background */}
+            <div className="relative aspect-[16/8.2] w-full flex items-center justify-center animate-float-product mix-blend-lighten">
+              <div className="relative w-full h-full overflow-hidden studio-product-mask flex items-center justify-center">
                 <ResilientImage
                   src={HERO_STUDIO_IMAGE.src}
                   alt={HERO_STUDIO_IMAGE.alt}
                   fallbackLabel="REFRIJHON · Minisplit Cooling Experience"
-                  className="w-full h-full object-cover object-center scale-[1.08]"
+                  className="w-full h-full object-cover object-center scale-[1.08] brightness-[1.05] contrast-[1.08]"
                 />
               </div>
             </div>
 
-            {/* Animated Cold Airflow SVG Ribbons radiating from louver */}
+            {/* Animated Cold Airflow SVG Ribbons radiating seamlessly from louver */}
             <svg
               aria-hidden="true"
               viewBox="0 0 800 220"
               fill="none"
-              className="relative z-20 -mt-12 sm:-mt-16 w-full h-24 sm:h-36 pointer-events-none"
+              className="relative z-20 -mt-16 sm:-mt-24 w-full h-24 sm:h-36 pointer-events-none"
             >
               <defs>
                 <linearGradient id="airFlowGrad1" x1="0" y1="0" x2="0" y2="1">
